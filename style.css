@@ -1,0 +1,57 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+    margin-bottom: 40px;
+}
+
+.botoes {
+    position: relative;
+    width: 100%;
+    height: 120px;
+}
+
+button {
+    padding: 15px 35px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+#sim {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#sim:hover {
+    transform: scale(1.3);
+}
+
+#nao {
+    background-color: #f44336;
+    color: white;
+    position: absolute;
+    left: 220px;
+    top: 40px;
+}
